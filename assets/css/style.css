@@ -1,0 +1,374 @@
+@import url(reset.css);
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: 'Roboto', sans-serif;
+}
+nav{
+    margin-top: 20px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 20px;
+    padding-bottom: 20px;
+}
+#menu-bar{
+    color: red;
+    width: 24px;
+    height: 24px;
+    top: 16px;
+    left: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+[id^='line-bar']{
+    width: 18px;
+    height: 0px;
+    left: 3px;
+    border: 2px solid #000000;
+    border-radius: 2px;
+}
+#line-bar1{
+    top: 6px;
+}
+#line-bar2{
+    top: 12px;
+}
+#line-bar3{
+    top: 18px;
+}
+#left-nav{
+    display: flex;
+    height: 56px;
+    padding-right: 24px;
+    padding-left: 24px;
+    align-items:center;
+    column-gap: 30px;
+}
+#logo-bar img{
+    width: 90px;
+    height: 20px;
+    top: 18px;
+    left: 80px;
+    cursor: pointer;
+}
+#center-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 404px;
+    height: 40px;
+    border: 1px solid #CCCCCC
+}
+#search-bar{
+    width: 348px;
+    top: 8px;
+    left: 526px;
+}
+#search-bar input{
+    height: 40px;
+    border: 1px solid #CCCCCC;
+    background: #FFFFFF;
+}
+#search-btn{
+    width: 57px;
+    height: 40px;
+    top: 8px;
+    left: 873px;
+    border: 1px solid #CCCCCC;
+    background: #F8F8F8;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    cursor: pointer;
+
+}
+#search-btn img{
+    width: 24px;
+    height: 24px;
+    top: 16px;
+    left: 887px;
+}
+
+#search-bar input{
+width: 100%;
+    height: 100%;
+    padding-left: 8px;
+    border: none;
+    outline: none;
+}
+
+#right-nav{
+    width: 130px;
+    height: 34px;
+    gap: 24px;
+    padding-right: 24px;
+    display: flex;
+    justify-content: space-evenly;
+}
+#video-icon, #notification-icon{
+    cursor: pointer;
+}
+#user-icon img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+main{
+    display: flex;
+}
+
+#watching-video {
+    min-width: 952px;
+    height: 746px;
+    margin-left: 80px;
+    top: 84px;
+    left: 75px;
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+#video-player{
+    width: 952px;
+    height: 537px;
+    font-size: 50px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000000;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+#video-details h2{
+    font-weight: 600;
+    font-size: 20px;
+}
+#video-details h3{
+    width: 391px;
+    height: 16px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-size: 14px;
+}
+#video-details h4{
+    width: 510px;
+    height: 64px;
+    margin-top: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #515151;
+}
+
+#video-actions{
+    width: 902px;
+    height: 42px;
+    gap: 42px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 20px;
+}
+
+#channel-info{
+    width: 170px;
+    height: 42px;
+    gap: 12px;
+    display: flex;
+}
+
+#channel-avatar img{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+#channel-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 150px;
+}
+#channel-details h3{
+    width: 106px;
+    height: 32px;
+    font-weight: 600;
+    font-size: 14px;
+}
+#channel-details h4{
+    font-weight: 400;
+    font-size: 14px;
+}
+
+#subscribe-info{
+    width: 159px;
+    height: 40px;
+    border-radius: 2px;
+}
+#subscribe-btn{
+    width: 159px;
+    height: 40px;
+    top: 1px;
+    left: 202px;
+    border-radius: 2px;
+    background: #CC0000;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+#like-info{
+    min-width: 63px;
+    height: 24px;
+    display: flex;
+    align-items: flex-end;
+}
+#like-count-img{
+    width: 24px;
+    height: 24px;
+    top: 9px;
+    left: 403px;
+    cursor: pointer;
+}
+#like-count{
+    width: 50px;
+    height: 16px;
+    top: 13px;
+    left: 435px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: end;
+}
+
+#dislike-info{
+    min-width: 63px;
+    height: 24px;
+    display: flex;
+    align-items: flex-end;
+}
+#dislike-count-img{
+    width: 24px;
+    height: 24px;
+    top: 9px;
+    left: 403px;
+    cursor: pointer;
+}
+#dislike-count{
+    width: 31px;
+    height: 16px;
+    top: 13px;
+    left: 435px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: end;
+}
+
+#share-info{
+    width: 115px;
+    height: 24px;
+    display: flex;
+    align-items: flex-end;
+}
+#share-img img{
+    width: 24px;
+    height: 24px;
+    top: 9px;
+    left: 650px;
+    cursor: pointer;
+}
+#share-text{
+    width: 53px;
+    height: 16px;
+    top: 13px;
+    left: 682px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: end;
+}
+
+#download-info{
+    width: 75px;
+    height: 24px;
+    display: flex;
+    align-items: flex-end;
+}
+#download-img img{
+    width: 24px;
+    height: 24px;
+    top: 9px;
+    left: 807px;
+    cursor: pointer;
+}
+#download-text{
+    min-width: 83px;
+    height: 16px;
+    top: 13px;
+    left: 839px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: end;
+}
+
+#side-bar{
+    min-width: 360px;
+    height: 938px;
+    top: 84px;
+    left: 1052px;
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.video-play-list{
+    max-width: 200px;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px 0px;
+}
+
+.video-play-list-thumb img{
+    width: 160px;
+    height: 90px;
+    cursor: pointer;
+}
+
+.video-play-list-info{
+    min-width: 130px;
+    height: 89px;
+    left: 176px;
+    padding: 0px 20px 0px;
+    cursor: pointer;
+}
+.video-play-list-info-title{
+    width: 196px;
+    height: 32px;
+    left: 176px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.video-play-list-info-channel{
+    width: 196px;
+    height: 14px;
+    top: 40px;
+    left: 176px;
+    font-weight: 400;
+    font-size: 12px;
+    color: #515151;
+}
+.video-play-list-info-description{
+    max-width: 196px;
+    height: 28px;
+    top: 61px;
+    left: 176px;
+    font-weight: 400;
+    font-size: 12px;
+    color: #515151;
+}
